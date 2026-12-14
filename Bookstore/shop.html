@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookNest | All Books</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+<style>
+    body { background-color: #fefefe; font-family: 'Poppins', sans-serif; }
+    .filter-sidebar { background: #ffcc70; padding: 20px; border-radius: 10px; }
+    .book-card img { height: 220px; object-fit: cover; border-radius: 10px; }
+    .book-card { transition: 0.3s; }
+    .book-card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+    .pagination .page-link { color: #ff6f61; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-warning">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">📚 BookNest</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#shopNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="shopNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#" class="nav-link active">Shop</a></li>
+      </ul>
+      <a href="#" class="text-dark"><i class="fas fa-shopping-cart fs-4"></i></a>
+    </div>
+  </div>
+</nav>
+
+<!-- Shop Content -->
+<div class="container my-5">
+  <div class="row g-4">
+    <!-- Sidebar Filters -->
+    <div class="col-md-3">
+      <div class="filter-sidebar">
+        <h5 class="fw-bold mb-3">Filters</h5>
+        <div class="mb-3">
+          <label class="form-label">Category</label>
+          <select class="form-select">
+            <option>All</option>
+            <option>Fiction</option>
+            <option>Non-Fiction</option>
+            <option>Children</option>
+            <option>Academic</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Author</label>
+          <input type="text" class="form-control" placeholder="Author name">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Price Range</label>
+          <input type="range" class="form-range" min="0" max="100" id="priceRange">
+          <p>Under $<span id="priceValue">50</span></p>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Rating</label>
+          <select class="form-select">
+            <option>All</option>
+            <option>4★ & up</option>
+            <option>3★ & up</option>
+            <option>2★ & up</option>
+          </select>
+        </div>
+        <button class="btn btn-danger w-100">Apply Filters</button>
+      </div>
+    </div>
+
+    <!-- Book Grid -->
+    <div class="col-md-9">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h4>All Books</h4>
+        <select class="form-select w-auto">
+          <option>Sort by Popularity</option>
+          <option>Latest</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card book-card p-2">
+            <img src="book1.jpg" class="card-img-top" alt="Book">
+            <div class="card-body text-center">
+              <h6>Magic Within</h6>
+              <p class="text-muted small">by Emma Stone</p>
+              <p class="text-success fw-bold">$12.00</p>
+              <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card book-card p-2">
+            <img src="book4.jpg" class="card-img-top" alt="Book">
+            <div class="card-body text-center">
+              <h6>Science World</h6>
+              <p class="text-muted small">by Alan Turing</p>
+              <p class="text-success fw-bold">$18.50</p>
+              <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card book-card p-2">
+            <img src="bok5.jpg" class="card-img-top" alt="Book">
+            <div class="card-body text-center">
+              <h6>World of Dreams</h6>
+              <p class="text-muted small">by Clara Lee</p>
+              <p class="text-success fw-bold">$15.99</p>
+              <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <nav class="mt-4">
+        <ul class="pagination justify-content-center">
+          <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+          <li class="page-item active"><a class="page-link" href="#">1</a></li>
+          <li class="page-item"><a class="page-link" href="#">2</a></li>
+          <li class="page-item"><a class="page-link" href="#">Next</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>
+</body>
+</html>

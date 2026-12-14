@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookNest | Your Online Book Haven</title>
+ <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+ <style>
+    body { font-family: 'Poppins', sans-serif; background: #f8f9fa; }
+    .navbar { background: linear-gradient(90deg, #ff6f61, #ffcc70); }
+    .hero { background: url('book3.jpg') center/cover no-repeat; height: 70vh; color: white; display: flex; align-items: center; text-align: center; }
+    .hero h1 { font-size: 3rem; font-weight: bold; text-shadow: 2px 2px 5px rgba(0,0,0,0.4); }
+    .book-card img { height: 250px; object-fit: cover; border-radius: 10px; }
+    .category-card { transition: 0.3s; }
+    .category-card:hover { transform: translateY(-5px); box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+    footer { background: #222; color: #fff; padding: 40px 0; }
+    footer a { color: #ffcc70; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">📚 BookNest</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+        <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+        <li class="nav-item"><a href="categories.html" class="nav-link">Categories</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center">
+        <input type="text" class="form-control me-2" placeholder="Search books...">
+        <a href="#" class="text-white"><i class="fas fa-shopping-cart fs-4"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <h1>Discover Your Next Favorite Book</h1>
+    <p class="lead"><b>Find bestsellers, classics, and new releases — all in one place!</b></p>
+    <a href="book-details.html" class="btn btn-lg btn-warning mt-3">Shop Now</a>
+  </div>
+</section>
+
+<!-- Featured Books -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold text-primary">Featured Books</h2>
+    <div class="row g-4">
+      <div class="col-md-4 col-lg-3">
+        <div class="card book-card p-2">
+          <img src="book1.jpg" class="card-img-top" alt="Book">
+          <div class="card-body text-center">
+            <h5 class="card-title">The Great Adventure</h5>
+            <p class="text-muted">by John Doe</p>
+            <p class="fw-bold text-success">$14.99</p>
+            <button class="btn btn-outline-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-lg-3">
+        <div class="card book-card p-2">
+          <img src="book2.jpg" class="card-img-top" alt="Book">
+          <div class="card-body text-center">
+            <h5 class="card-title">Dream Beyond</h5>
+            <p class="text-muted">by Clara Lee</p>
+            <p class="fw-bold text-success">$19.50</p>
+            <button class="btn btn-outline-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-lg-3">
+        <div class="card book-card p-2">
+          <img src="book.jpg" class="card-img-top" alt="Book">
+          <div class="card-body text-center">
+            <h5 class="card-title">Mystery Lane</h5>
+            <p class="text-muted">by Sarah White</p>
+            <p class="fw-bold text-success">$11.99</p>
+            <button class="btn btn-outline-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-lg-3">
+        <div class="card book-card p-2">
+          <img src="i.jpg" class="card-img-top" alt="Book">
+          <div class="card-body text-center">
+            <h5 class="card-title">Science Secrets</h5>
+            <p class="text-muted">by Alan Kay</p>
+            <p class="fw-bold text-success">$22.00</p>
+            <button class="btn btn-outline-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+ <section class="py-5 bg-light" id="categories">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold text-primary">Explore by Categories</h2>
+
+    <div class="row g-4">
+      <!-- Fiction -->
+      <div class="col-md-6 col-lg-3">
+        <div class="category-card text-white p-4 rounded shadow" style="background-image: url('book9.jpg');">
+          <div class="bg-dark bg-opacity-50 p-3 rounded">
+            <h4 class="fw-bold">Fiction</h4>
+            <p class="small mb-1">🌟 The Silent Star – $14.99</p>
+            <p class="small mb-3">✨ Hidden Truths – $12.50</p>
+            <a href="shop.html" class="btn btn-warning btn-sm fw-bold">View All</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Non-Fiction -->
+      <div class="col-md-6 col-lg-3">
+        <div class="category-card text-white p-4 rounded shadow" style="background-image: url('i.jpg');">
+          <div class="bg-dark bg-opacity-50 p-3 rounded">
+            <h4 class="fw-bold">Non-Fiction</h4>
+            <p class="small mb-1">📘 The Power Within – $16.00</p>
+            <p class="small mb-3">💡 Think Smart – $13.75</p>
+            <a href="book-details.html" class="btn btn-info btn-sm fw-bold text-white">View All</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Children -->
+      <div class="col-md-6 col-lg-3">
+        <div class="category-card text-white p-4 rounded shadow" style="background-image: url('bok5.jpg');">
+          <div class="bg-dark bg-opacity-50 p-3 rounded">
+            <h4 class="fw-bold">Children</h4>
+            <p class="small mb-1">🐻 Teddy’s World – $9.99</p>
+            <p class="small mb-3">🦄 Magic Tales – $11.49</p>
+            <a href="book-details.html" class="btn btn-success btn-sm fw-bold">View All</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Academic -->
+      <div class="col-md-6 col-lg-3">
+        <div class="category-card text-white p-4 rounded shadow" style="background-image: url('a.jpg');">
+          <div class="bg-dark bg-opacity-50 p-3 rounded">
+            <h4 class="fw-bold">Academic</h4>
+            <p class="small mb-1">📚 Physics Simplified – $18.99</p>
+            <p class="small mb-3">📖 World History – $20.00</p>
+            <a href="book-details.html" class="btn btn-danger btn-sm fw-bold">View All</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!--about us-->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2 class="fw-bold text-primary mb-3">About BookVerse</h2>
+    <p class="text-muted">Founded in 2010, BookVerse grew from a cozy local bookstore into a thriving online destination for readers. We believe in spreading knowledge, imagination, and inspiration—one book at a time.</p>
+  </div>
+</section>
+
+<!-- Mission & Vision -->
+<section class="py-4 bg-light">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card mission-card p-4 h-100 text-center">
+          <h4 class="text-primary fw-bold mb-3">🎯 Our Mission</h4>
+          <p>To make reading joyful and accessible for everyone, connecting authors and readers through a community built on curiosity and creativity.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card mission-card p-4 h-100 text-center">
+          <h4 class="text-success fw-bold mb-3">🌈 Our Vision</h4>
+          <p>To become the most loved online bookstore where stories spark change, imagination, and lifelong learning.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2 class="fw-bold text-primary mb-5">Meet Our Team</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-3">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="team-img">
+        <h6 class="fw-bold mt-2">Emma Stone</h6>
+        <p class="text-muted small">Founder & CEO</p>
+      </div>
+      <div class="col-md-3">
+        <img src="https://randomuser.me/api/portraits/men/36.jpg" class="team-img">
+        <h6 class="fw-bold mt-2">David Lee</h6>
+        <p class="text-muted small">Marketing Head</p>
+      </div>
+      <div class="col-md-3">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" class="team-img">
+        <h6 class="fw-bold mt-2">Sophia Clark</h6>
+        <p class="text-muted small">Lead Designer</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--contact-->
+
+<!-- Footer -->
+<footer class="text-center">
+  <div class="container">
+    <h5>BookNest</h5>
+    <p>Follow us:</p>
+    <div class="d-flex justify-content-center mb-3">
+      <a href="#" class="mx-2"><i class="fab fa-facebook"></i></a>
+      <a href="#" class="mx-2"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="mx-2"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p>&copy; 2025 BookNest | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

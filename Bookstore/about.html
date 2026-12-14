@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookNest | Your Online Book Haven</title>
+ <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+ <style>
+    .hero-about {
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      color: #fff;
+      padding: 100px 0;
+      text-align: center;
+    }
+    .mission-card {
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform .3s;
+    }
+    .mission-card:hover { transform: translateY(-5px); }
+    .team-img {
+      width: 120px; height: 120px;
+      border-radius: 50%; object-fit: cover;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="hero-about">
+  <div class="container">
+    <h1 class="fw-bold display-5">Our Story</h1>
+    <p class="lead">Where every page connects hearts and minds.</p>
+  </div>
+</section>
+
+<!-- Introduction -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2 class="fw-bold text-primary mb-3">About BookVerse</h2>
+    <p class="text-muted">Founded in 2010, BookVerse grew from a cozy local bookstore into a thriving online destination for readers. We believe in spreading knowledge, imagination, and inspiration—one book at a time.</p>
+  </div>
+</section>
+
+<!-- Mission & Vision -->
+<section class="py-4 bg-light">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card mission-card p-4 h-100 text-center">
+          <h4 class="text-primary fw-bold mb-3">🎯 Our Mission</h4>
+          <p>To make reading joyful and accessible for everyone, connecting authors and readers through a community built on curiosity and creativity.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card mission-card p-4 h-100 text-center">
+          <h4 class="text-success fw-bold mb-3">🌈 Our Vision</h4>
+          <p>To become the most loved online bookstore where stories spark change, imagination, and lifelong learning.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2 class="fw-bold text-primary mb-5">Meet Our Team</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-3">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="team-img">
+        <h6 class="fw-bold mt-2">Emma Stone</h6>
+        <p class="text-muted small">Founder & CEO</p>
+      </div>
+      <div class="col-md-3">
+        <img src="https://randomuser.me/api/portraits/men/36.jpg" class="team-img">
+        <h6 class="fw-bold mt-2">David Lee</h6>
+        <p class="text-muted small">Marketing Head</p>
+      </div>
+      <div class="col-md-3">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" class="team-img">
+        <h6 class="fw-bold mt-2">Sophia Clark</h6>
+        <p class="text-muted small">Lead Designer</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+ 
+    <script src="script.js"></script>
+</body>
+</html>

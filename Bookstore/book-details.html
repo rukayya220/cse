@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookNest | Your Online Book Haven</title>
+ <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+
+  <style>
+    body { font-family: 'Poppins', sans-serif; background-color: #fdf6f0; }
+    .navbar { background: linear-gradient(90deg, #ff6f61, #ffcc70); }
+    .book-section { background: #fff; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); overflow: hidden; }
+    .book-cover img { width: 100%; border-radius: 15px; }
+    .price-tag { font-size: 1.8rem; color: #ff6f61; font-weight: bold; }
+    .btn-buy { background: #ff6f61; color: #fff; border: none; }
+    .btn-buy:hover { background: #ffcc70; color: #000; }
+    .rating i { color: gold; }
+    .review-box { background: #fff8e1; padding: 15px; border-radius: 10px; margin-bottom: 10px; }
+    .related-books img { height: 220px; object-fit: cover; border-radius: 10px; transition: 0.3s; }
+    .related-books img:hover { transform: scale(1.05); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">📚 BookNest</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+      </ul>
+      <a href="#" class="text-white"><i class="fas fa-shopping-cart fs-4"></i></a>
+    </div>
+  </div>
+</nav>
+
+<!-- Book Details -->
+<section class="container my-5">
+  <div class="book-section p-4">
+    <div class="row g-4 align-items-center">
+      <div class="col-md-4 book-cover">
+        <img src="a.jpg" alt="Book Cover">
+      </div>
+      <div class="col-md-8">
+        <h2 class="fw-bold">The Science of Wonder</h2>
+        <p class="text-muted">by <strong>Dr. Alan Bright</strong></p>
+        <div class="rating mb-2">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><i class="far fa-star"></i>
+          <span class="ms-2 text-muted">(3.5 / 5)</span>
+        </div>
+        <p><strong>Genre:</strong> Science, Non-fiction</p>
+        <p><strong>ISBN:</strong> 978-3-16-148410-0</p>
+        <p><strong>Publication Date:</strong> June 12, 2024</p>
+        <h3 class="price-tag mt-3">$24.99</h3>
+
+        <div class="mt-3">
+          <button class="btn btn-buy me-2"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+          <button class="btn btn-outline-dark"><i class="fas fa-bolt"></i> Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <hr class="my-4">
+
+    <!-- Description -->
+    <div class="description">
+      <h4 class="fw-bold mb-3 text-primary">Book Description</h4>
+      <p>
+        "The Science of Wonder" takes you on a journey through the marvels of the universe — from the
+        smallest atoms to the largest galaxies. Dr. Alan Bright explains complex scientific concepts
+        in an engaging and easy-to-understand way, inspiring readers to explore the wonders of nature
+        and the mysteries of existence.
+      </p>
+    </div>
+
+    <!-- Ratings & Reviews -->
+    <div class="reviews mt-5">
+      <h4 class="fw-bold text-success mb-3">Ratings & Reviews</h4>
+      <div class="review-box">
+        <strong>⭐️⭐️⭐️⭐️⭐️ - Emily</strong>
+        <p>"Absolutely loved the explanations! Perfect for science lovers."</p>
+      </div>
+      <div class="review-box">
+        <strong>⭐️⭐️⭐️⭐️ - John</strong>
+        <p>"Very informative, though a bit heavy at times. Still a great read!"</p>
+      </div>
+      <div class="mt-3">
+        <textarea class="form-control" rows="3" placeholder="Write your review..."></textarea>
+        <button class="btn btn-buy mt-2">Submit Review</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Related Books -->
+<section class="container my-5">
+  <h4 class="fw-bold text-center mb-4 text-danger">You Might Also Like</h4>
+  <div class="row text-center g-4 related-books">
+    <div class="col-md-4 col-lg-2">
+      <div class="card p-2">
+        <img src="book3.jpg" alt="">
+        <div class="card-body">
+          <h6>The Hidden Cosmos</h6>
+          <p class="text-muted small">by Clara Lee</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-lg-2">
+      <div class="card p-2">
+        <img src="book4.jpg" alt="">
+        <div class="card-body">
+          <h6>Beyond Infinity</h6>
+          <p class="text-muted small">by Sam Rogers</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-lg-2">
+      <div class="card p-2">
+        <img src="bok5.jpg" alt="">
+        <div class="card-body">
+          <h6>Wonders of Earth</h6>
+          <p class="text-muted small">by Lisa Bloom</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-lg-2">
+      <div class="card p-2">
+        <img src="book7.jpg" alt="">
+        <div class="card-body">
+          <h6>Light Years Away</h6>
+          <p class="text-muted small">by Paul Grant</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-lg-2">
+      <div class="card p-2">
+        <img src="book8.jpg" alt="">
+        <div class="card-body">
+          <h6>Future Minds</h6>
+          <p class="text-muted small">by Diana Kim</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-lg-2">
+      <div class="card p-2">
+        <img src="book9.jpg" alt="">
+        <div class="card-body">
+          <h6>Echoes of Space</h6>
+          <p class="text-muted small">by Mark Benson</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
